@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Datasets (keep data/README.md)
+data/*.csv
+data/*.zip
+data/*.sqlite
+data/*.parquet
+data/*.gz
+
+# Model weights and serialized artifacts
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.joblib
+
+# Secrets and local environment
+.env
+kaggle.json
